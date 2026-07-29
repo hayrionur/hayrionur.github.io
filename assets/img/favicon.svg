@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Hayri Onur Yalısı">
+  <rect width="32" height="32" fill="#f6f2ea"/>
+  <path d="M4 11 16 4l12 7v1H4z" fill="#782d1d"/>
+  <rect x="6" y="12" width="20" height="14" fill="#9c3d28"/>
+  <g fill="#f6f2ea" opacity=".55">
+    <rect x="6" y="15" width="20" height="1"/>
+    <rect x="6" y="18" width="20" height="1"/>
+    <rect x="6" y="21" width="20" height="1"/>
+  </g>
+  <rect x="13" y="14" width="6" height="8" fill="#f6f2ea"/>
+  <rect x="15.6" y="14" width="0.9" height="8" fill="#9c3d28"/>
+  <rect x="13" y="17.6" width="6" height="0.9" fill="#9c3d28"/>
+  <rect x="3" y="27" width="26" height="2" fill="#45555c"/>
+</svg>
